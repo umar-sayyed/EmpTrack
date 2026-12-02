@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee </title>
+    <link rel="stylesheet" href="{{url_for('static',filename='css/home.css')}}">
+</head>
+
+<body>
+    <h1>Employee's Details</h1>
+    <div align="center">
+
+        {% if data %}
+        <table class="employee_table">
+            <tr class="columns">
+                <th>ID</th>
+                <th>Name</th>
+                <th>Salary</th>
+                <th>Age</th>
+                <th>Actions</th>
+            </tr>
+
+            {% for e in data %}
+            <tr>
+                <td>{{e.id}}</td>
+                <td>{{e.name}}</td>
+                <td>{{e.salary}}</td>
+                <td>{{e.age}}</td>
+                <td> <a href="/edit_employee/{{e.id}}">Edit</a> | <a href="/delete_employee/{{e.id}}">Delete</a> </td>
+            </tr>
+            {% endfor %}
+
+        </table>
+
+        {% else %}
+        <h2>No Records Available Please Insert Then Try </h2>
+        {% endif %}
+    </div>
+
+    <div align="center" class="add_btn"> <a href="/add_employee" class="btn"> Add New Employee</a></div>
+
+
+</body>
+
+</html>

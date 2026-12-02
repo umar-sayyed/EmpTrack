@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: brown;
+    text-align: center;
+    text-decoration: underline;
+    padding-top: 40px;
+    font-size: 70px;
+
+}
+
+
+.employee_table {
+    margin-top: 50px;
+    border: solid black 3px;
+    border-collapse: collapse;
+}
+
+.employee_table th {
+    background-color: #901a1e;
+    color: white;
+    font-size: 25px;
+
+}
+
+.employee_table td {
+    font-size: 25px;
+}
+
+
+.employee_table th,
+.employee_table td {
+
+    border-bottom: solid black 2px;
+    border-left: solid 2px black;
+    padding: 10px;
+
+}
+
+.employee_table td a {
+    text-decoration: none;
+}
+
+/* 
+.employee_table tr:hover{
+    background-color: brown;
+    color: white;
+} */
+
+
+.add_btn {
+    margin-top: 50px;
+}
+
+
+.btn {
+    border: solid brown 3px;
+    padding: 8px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 30px;
+    background-color: white;
+    color: brown;
+
+}
+
+.btn:hover {
+    background-color: brown;
+    color: white;
+}
+
+h2{
+
+    margin-top: 50px;
+    font-size: 40px;
+}

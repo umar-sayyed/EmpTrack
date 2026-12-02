@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Employee</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='/css/edit_employee.css')}}">
+</head>
+
+<body>
+
+    <div align="center">
+
+        <h1>Edit Details of Employee</h1>
+
+
+
+        <form action='/edit_employee/{{id}}' method="post">
+            <h4>Employee ID &#10142; {{id }} </h4>
+
+            <div class="input_box">
+
+                <div><input class="emp_input" type="text" required name="name" placeholder="Name" value="{{emp.name}}">
+                </div> <br>
+
+                <div><input class="emp_input" type="number" required name="age" placeholder="Age" min="18" max="65"
+                        value={{emp.age}}></div>
+                <br>
+
+                <div><input class="emp_input" type="number" required name="salary" placeholder="Salary" min="0"
+                        value={{emp.salary}}>
+                </div>
+
+            </div>
+
+
+            <button type="submit" class="update_btn">Update</button>
+        </form>
+    </div>
+
+
+
+</body>
+
+</html>
